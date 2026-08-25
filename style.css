@@ -1,0 +1,43 @@
+header, footer{
+    margin-top: 50px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: bold;
+}
+.boxlar{
+    display: flex;
+    justify-content: center;
+   gap: 100px;
+    
+}
+h1{
+text-align: center;
+font-size: 64px;
+margin: 100px;
+}
+
+.box{
+
+  
+     font-size: 64px;
+    background-color: red;
+    color: white;
+    width: 500px;
+    height: 450px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+}
